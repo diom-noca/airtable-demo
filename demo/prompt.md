@@ -1,1 +1,1 @@
-Create a public page that shows a Airtable record list. Prefill three fictional records for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live Airtable account. No login.
+Create a public page that looks like an Airtable grid named Vendor intake. Show columns Company, Status, and Owner. Prefill Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Changing a status downloads the row. Do not connect a live Airtable account. No login.

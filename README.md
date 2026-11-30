@@ -1,10 +1,10 @@
 # Airtable: update a record status and download the record
 
-The [Airtable integration](https://noca.ai/integrations/airtable/) connects Noca to Airtable records. This demo is a public page with three fictional records. It does not sign in to a live Airtable account.
+The [Airtable integration](https://noca.ai/integrations/airtable/) connects Noca to Airtable records. This demo is a public page that resembles the product, using mock data. It does not sign in to a live account.
 
 ## What the demo does
 
-The list has three fictional records for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Each has a status. Changing a status downloads an updated record.
+The page is laid out like the product and filled with mock records for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Changing a status downloads an updated record.
 
 There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
 
@@ -26,7 +26,7 @@ flowchart LR
 ## The exact prompt
 
 ```text
-Create a public page that shows a Airtable record list. Prefill three fictional records for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live Airtable account. No login.
+Create a public page that looks like an Airtable grid named Vendor intake. Show columns Company, Status, and Owner. Prefill Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Changing a status downloads the row. Do not connect a live Airtable account. No login.
 ```
 
 ## How it works
