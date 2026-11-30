@@ -2,10 +2,10 @@ repo: airtable-demo
 title: Airtable: update a record status and download the record
 github: https://github.com/diom-noca/airtable-demo
 pages: https://diom-noca.github.io/airtable-demo/
-one_liner: A prompt builds a public page with three Airtable records, and a download when a status changes.
+one_liner: Try an Airtable-style Vendor intake grid with Company, Status, and Owner columns. Change a status to download the updated row.
 product: Airtable Integration
 product_url: https://noca.ai/integrations/airtable/
-demo_url:
+demo_url: https://app.noca.ai/s/vYt9bkr
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=airtable-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=airtable-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-zapier/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the record page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live demo linked above to try the Vendor intake grid. No Airtable account is required.
   - q: Does this demo connect to a live Airtable account?
     a: No. It uses three fictional records so the demo does not need a paid Airtable account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
   - q: What should happen when a status changes?

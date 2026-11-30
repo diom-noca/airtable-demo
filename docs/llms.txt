@@ -1,7 +1,8 @@
 # Airtable: update a record status and download the record
 
-A prompt builds a public page with three Airtable records, and a download when a status changes.
+Try an Airtable-style Vendor intake grid with Company, Status, and Owner columns. Change a status to download the updated row.
 
+Live demo: https://app.noca.ai/s/vYt9bkr
 Product: https://noca.ai/integrations/airtable/
 Source: https://github.com/diom-noca/airtable-demo
 Organization: https://noca.ai/llms.txt

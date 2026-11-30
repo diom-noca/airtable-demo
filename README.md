@@ -4,23 +4,21 @@ The [Airtable integration](https://noca.ai/integrations/airtable/) connects Noca
 
 ## What the demo does
 
-The page is laid out like the product and filled with mock records for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Changing a status downloads an updated record.
-
-There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
+[Open the live Airtable demo](https://app.noca.ai/s/vYt9bkr). The **Vendor intake** grid has **Company**, **Status**, and **Owner** columns and uses fictional vendor records. Change a vendor’s status to download the updated row.
 
 ## Flow
 
 ```mermaid
 flowchart LR
-  list[Airtable record list] --> change[Change a status]
+  list[Vendor intake grid] --> change[Change a status]
   change --> file[Download updated record]
 ```
 
 ## Quick start
 
-1. Read the prompt below.
-2. Paste it into Noca and publish the page.
-3. Change one status and download the record.
+1. Open the [live demo](https://app.noca.ai/s/vYt9bkr).
+2. Change a vendor’s status to download the updated row.
+3. To rebuild the demo, paste the prompt below into Noca.
 4. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=airtable-demo).
 
 ## The exact prompt
@@ -31,13 +29,13 @@ Create a public page that looks like an Airtable grid named Vendor intake. Show 
 
 ## How it works
 
-The prompt asks for the record list, not a live connection. Noca builds the page from the fictional records. This repository stores the prompt and the product links. It does not call the Airtable API. A real Airtable connection can replace the records after the page works. When you publish the view URL, that link becomes the live demo.
+Noca builds the Vendor intake grid from fictional records. The public demo does not require sign-in or call the Airtable API.
 
 ## FAQ
 
 ### Where is the live demo?
 
-A public view URL is added here after the record page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+Open the live demo linked above to try the Vendor intake grid. No Airtable account is required.
 
 ### Does this demo connect to a live Airtable account?
 
